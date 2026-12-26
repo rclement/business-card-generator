@@ -32,7 +32,7 @@ Changelog = "https://github.com/rclement/business-card-generator/blob/main/CHANG
 dev = [
     "bandit==1.9.4",
     "faker==40.83.0",
-    "httpx2==2.18.1",
+    "httpx2==2.18.2",
     "invoke==3.0.3",
     "mypy==2.5.0",
     "pytest==9.2.0",
