@@ -33,7 +33,7 @@ dev = [
     "bandit==1.9.4",
     "faker==40.83.0",
     "httpx2==2.18.4",
-    "invoke==3.0.3",
+    "invoke==3.0.4",
     "mypy==2.5.0",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
